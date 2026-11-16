@@ -11,7 +11,6 @@
 #define SCRLH 2
 #define DEVICE 3
 #define BLTH 4
-#define SNIPE 5
 
 / {
   behaviors {
@@ -36,7 +35,7 @@
     default_layer {
       display-name = "Default";
       bindings = <
-        &mkp MCLK &mto SCRLM SNIPE &ltm BLTH MB4 &ltm DEVICE MB5
+        &mkp MCLK &mo SCRLM &ltm BLTH MB4 &ltm DEVICE MB5
         &mkp RCLK                                          &mkp LCLK
       >;
     };
@@ -66,13 +65,6 @@
       bindings = <
         &bt BT_SEL 0 &bt BT_SEL 1 &trans &bt BT_SEL 2
         &bt BT_SEL 3                     &bt BT_SEL 4
-      >;
-    };
-    snipe_layer {
-      display-name = "Snipe";
-      bindings = <
-        &trans &to DEFAULT &trans &trans
-        &trans               &trans
       >;
     };
   };
